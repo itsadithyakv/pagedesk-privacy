@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagedesk</title><meta name="description" content="Privacy policy and terms of use for Pagedesk, the Pages, Numbers and Keynote viewer and converter for Windows.">
+<link rel="icon" href="icon.png"><style>
+:root { --bg:#f5fafe; --card:#ffffff; --ink:#0f2733; --muted:#5a6b76; --line:#e2edf4; --accent:#0b7cc1; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0e1a22; --card:#152430; --ink:#eaf3f9; --muted:#9fb3c0; --line:#243542; --accent:#5cc8ff; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; }
+header img { width:44px; height:44px; border-radius:10px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; }
+nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+nav a { color:var(--muted); text-decoration:none; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.lead { font-size:18px; color:var(--muted); margin:0 0 28px; }
+.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards strong { font-size:17px; } .cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { .cards { grid-template-columns:1fr; } nav { display:none; } }
+</style></head>
+<body><main>
+<header><img src="icon.png" alt=""><a href="./">Pagedesk</a><nav><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
+<h1>Pagedesk</h1>
+<p class="lead">Open, print and convert Apple Pages, Numbers and Keynote files on Windows. No Apple ID, no upload — everything runs on your PC.</p>
+<div class="cards">
+<a href="privacy/"><strong>Privacy policy</strong><span>We collect nothing. Your files never leave your PC.</span></a>
+<a href="terms/"><strong>Terms of use</strong><span>The short, plain rules for using Pagedesk.</span></a>
+</div>
+<footer>Pagedesk is made by PaperKite. It is not affiliated with or endorsed by Apple. Your files never leave your PC unless you choose to send them.</footer>
+</main></body></html>
